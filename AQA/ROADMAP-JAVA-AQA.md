@@ -239,7 +239,7 @@
 - тело запроса и ответа;
 - JSON;
 - REST;
-- отличие REST от SOAP;
+- отличие REST от SOAP, включая базовое понимание операции/метода SOAP;
 - HTTPS и базовую идею TLS;
 - базовые понятия TCP/IP.
 
@@ -762,6 +762,17 @@ Allure входит в указанный стек проекта, хотя в �
 - Docker Compose и Kafka повторялись в тематических фрагментах.
 
 Повтор не означает, что материал надо проходить повторно. Возвращаться к нему только при необходимости.
+
+
+## 5.1. Точные варианты повторных пересылок с тайм-кодами
+
+В нескольких пересланных сообщениях те же материалы сопровождались более длинными URL с плейлистом и тайм-кодами. Основные ссылки уже есть в каталоге; ниже сохранены и эти варианты, чтобы не потерять исходные точки входа:
+
+- API workshop, вариант с пометкой ментора «тут тесты по спеке»: https://www.youtube.com/watch?v=UlUCgDK9nIw&list=PLNSmyatBJig6q99mVcVozd6mnZu2oXtur&index=7&t=2785s&pp=iAQB
+- CI глазами тестировщика, часть 1: https://www.youtube.com/watch?v=Ro8og5219X4&list=PLNSmyatBJig6q99mVcVozd6mnZu2oXtur&index=18&t=3593s&pp=iAQB
+- CI/CD глазами тестировщика, часть 2: https://www.youtube.com/watch?v=tp7p4WxxIg4&list=PLNSmyatBJig5wSlBhPUMPPUlpbkPLzoLC&index=7&t=1592s&pp=iAQB
+- Круглый стол о построении тестирования с нуля: https://www.youtube.com/watch?v=Nv3-o5hYxpM&list=PLNSmyatBJig6q99mVcVozd6mnZu2oXtur&index=17&t=4s
+- Мок-собеседование Senior Backend Automation QA: https://www.youtube.com/watch?v=JKGBgretcw8&list=PLNSmyatBJig4RlcYC_JGSPqa-kawJX7Pn&index=10&t=3704s&pp=iAQB
 
 # 6. Что отсутствует и требует отдельной загрузки
 
