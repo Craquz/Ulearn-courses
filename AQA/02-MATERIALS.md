@@ -105,7 +105,7 @@ https://cloud.mail.ru/public/cTMj/kgQKpVSX9
 ### Dynamic Tests и Extensions
 
 - JUnit Dynamic Tests: https://www.baeldung.com/junit5-dynamic-tests
-- JUnit Extensions: исходная ссылка указана с пробелом после знака равенства — https://www.youtube.com/watch?v= E9SfAniMq0g
+- JUnit Extensions: исходная ссылка указана с пробелом после знака равенства — https://www.youtube.com/watch?v= E9SfAniMq0g. Возможный исправленный URL по тому же ID: https://www.youtube.com/watch?v=E9SfAniMq0g
 
 **Неоднозначность:** в исходном сообщении тот же идентификатор видео E9SfAniMq0g далее подписан как GraphQL. Проверить заголовок видео; не считать это двумя разными роликами.
 
